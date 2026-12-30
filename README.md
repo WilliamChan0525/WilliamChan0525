@@ -1,6 +1,6 @@
 # Hi, I'm William
 
-I'm a developer based in Vancouver, building projects across Typescript, Python, Java, C++, Lua, and web development. My work ranges from practical web applications and data-structure exercises to Linux desktop automation.
+I'm a developer based in Vancouver, building projects across Typescript, Python, Java, C++, Lua, and web development. My work ranges from practical web applications and data-structure exercises to Linux/Mac desktop automation.
 
 ## Projects
 
